@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>My Mood Tracker</h1>
+        <div class="theme-switcher">
+            <button id="theme-toggle">Toggle Theme</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="card" id="mood-logger">
+            <h2>How are you feeling today?</h2>
+            <div class="mood-options">
+                <button class="mood-btn" data-mood="Happy">😊</button>
+                <button class="mood-btn" data-mood="Sad">😢</button>
+                <button class="mood-btn" data-mood="Angry">😠</button>
+                <button class="mood-btn" data-mood="Stressed">😫</button>
+                <button class="mood-btn" data-mood="Neutral">😐</button>
+            </div>
+        </section>
+
+        <section class="card" id="quote-display" style="display:none;">
+            <h2>Quote for your Mood</h2>
+            <blockquote id="quote-text"></blockquote>
+            <p id="quote-author"></p>
+        </section>
+
+        <section class="card" id="journal-section">
+            <h2>My Journal</h2>
+            <label for="gratitude-entry">Today, I'm grateful for...</label>
+            <textarea id="gratitude-entry" rows="3" placeholder="List one or two things..."></textarea>
+            
+            <label for="notes-entry">Optional notes for the day:</label>
+            <textarea id="notes-entry" rows="4" placeholder="How was your day?"></textarea>
+            
+            <button id="save-entry">Save Today's Entry</button>
+        </section>
+
+        <section class="card" id="mood-trends">
+            <h2>Your Mood Trends</h2>
+            <canvas id="mood-chart"></canvas>
+        </section>
+
+        <section class="card" id="insights-section">
+            <h2>Insights</h2>
+            <p id="insight-text">Your mood patterns will appear here after a few entries.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Your data is saved privately on your device.</p>
+    </footer>
+</body>
+</html>
